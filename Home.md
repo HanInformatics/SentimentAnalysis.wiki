@@ -10,6 +10,7 @@ Welcome to the SentimentAnalysis wiki!
 - 정신의학신문에서 트렌드 뉴스 수집, sqlite3 데이터베이스에 저장. 
 
 3. 향후 할 일:  
-  - 정서 장애 용어의 개념을 표현하는 지식 그래프(Knowledge graph) 구축 및 개발. What is KG? ->  https://en.wikipedia.org/wiki/Knowledge_Graph
+  - 정서 장애 용어의 개념을 표현하는 지식 그래프(Knowledge graph) 구축 및 개발. 
+      * What is KG? -> [What is KG?](https://www.google.com/search?q=knowledge+graph&oq=Knowledge+graph&aqs=chrome.0.0j69i65j0l4.3926j0j9&sourceid=chrome&ie=UTF-8)
   - 일반 감성(느낌, 생각, 의견), 감정 어휘를 표현하는 지식 그래프 구축 및 개발. 
 
