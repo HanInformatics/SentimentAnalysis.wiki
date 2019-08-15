@@ -1,4 +1,3 @@
-Welcome to the SentimentAnalysis wiki!
 
 # 8/16 킥오프 회의 중 서강대 분. 
 
