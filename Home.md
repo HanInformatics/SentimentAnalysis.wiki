@@ -5,7 +5,7 @@ Welcome to the SentimentAnalysis wiki!
 1. 과제 내용: 한국인의 감성, 감정, 정서 등과 관련한 단어를 수집하고 연관된 단어를 만들어내는 일.
     과제 성과: 특히 사회문제 해결에 도움이 되는 언어 자원이 되어야 함. 
 
-2. 현재: 깃허브 내용
+2. 현재: 깃허브 내용(2018년 12월)
 - 네이버에서 서비스되고 있는 정신의학용어 수집, sqlite3 데이터베이스에 저장
 - 정신의학신문에서 트렌드 뉴스 수집, sqlite3 데이터베이스에 저장. 
 
@@ -16,7 +16,7 @@ Welcome to the SentimentAnalysis wiki!
 
 
 # Knowledge Graph
-From lexicon & Text data to the Knowledge base of linking associated words/phrases
+From lexicon & Text data to the Knowledgebase of linking associated words/phrases
 
 **2018년 12월 <Lexicon & Text data>
 
@@ -30,7 +30,10 @@ summary:공황 장애란 심한 불안 발작과 이에 동반되는 다양한 �
 증상:
 치료:
 
-**2019년 12월 <(expected) Knowledge base>
+sqldb
+
+
+**2019년 12월 <(expected) Knowledgebase>
 
 
 **Refrences: 
