@@ -6,8 +6,8 @@ Welcome to the SentimentAnalysis wiki!
     과제 성과: 특히 사회문제 해결에 도움이 되는 언어 자원이 되어야 함. 
 
 2. 현재: 깃허브 내용(2018년 12월)
-- 네이버에서 서비스되고 있는 정신의학용어 수집, sqlite3 데이터베이스에 저장
-- 정신의학신문에서 트렌드 뉴스 수집, sqlite3 데이터베이스에 저장. 
+- Terminology: 네이버에서 서비스되고 있는 정신의학용어 수집, sqlite3 데이터베이스에 저장
+- Text data: 정신의학신문에서 트렌드 뉴스 수집, sqlite3 데이터베이스에 저장. 
 
 3. 향후 할 일:  
   - 정서 장애 용어의 개념을 표현하는 지식 그래프(Knowledge graph) 구축 및 개발. 
@@ -16,9 +16,9 @@ Welcome to the SentimentAnalysis wiki!
 
 
 # Knowledge Graph
-From lexicon & Text data to the Knowledgebase of linking associated words/phrases
+From Terminology & Text data to the Knowledgebase of linking associated words/phrases
 
-**2018년 12월 <Lexicon & Text data>
+**2018년 12월 <Terminology & Text data>
 
 https://github.com/HanInformatics/SentimentAnalysis/tree/master/data
 
