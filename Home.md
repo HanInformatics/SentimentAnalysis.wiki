@@ -30,12 +30,11 @@ summary:공황 장애란 심한 불안 발작과 이에 동반되는 다양한 �
 증상:
 치료:
 
-sqldb
-
 
 **2019년 12월 <(expected) Knowledgebase>
+* ### Text DB -> Graph DB
 
-
+****
 **Refrences: 
 
 https://en.wikipedia.org/wiki/Knowledge_Graph
