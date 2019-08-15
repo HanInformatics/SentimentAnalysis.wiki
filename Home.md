@@ -32,8 +32,8 @@ summary:공황 장애란 심한 불안 발작과 이에 동반되는 다양한 �
 
 
 **2019년 12월 <(expected) Knowledgebase>
-* ### Text DB -> Graph DB
-![Knowledge graph example-visualisation](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjjqdKvwYTkAhXJGaYKHZceCK4QjRx6BAgBEAQ&url=https%3A%2F%2Fwso2.com%2Fblog%2Fresearch%2Fprobabilistic-error-detection-model-for-knowledge-graph-refinement&psig=AOvVaw1x9FiTcVUrOrmhgpvxLe9p&ust=1565945578381889)
+* ### Text DB -> Graph DB ? Structured DB!
+![[Knowledge graph example-visualisation](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwso2.com%2Ffiles%2FFeatureImage.png&imgrefurl=https%3A%2F%2Fwso2.com%2Fblog%2Fresearch%2Fprobabilistic-error-detection-model-for-knowledge-graph-refinement&docid=f00lR5y_zMQLcM&tbnid=r3ahy0CiSNgHxM%3A&vet=10ahUKEwjg7cuAwITkAhVQUd4KHY8uD1sQMwh-KAIwAg..i&w=974&h=583&safe=active&bih=810&biw=1571&q=knowledge%20graph&ved=0ahUKEwjg7cuAwITkAhVQUd4KHY8uD1sQMwh-KAIwAg&iact=mrc&uact=8)]()
 
 ****
 **Refrences: 
