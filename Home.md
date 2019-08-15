@@ -32,6 +32,10 @@ News article example) https://github.com/HanInformatics/SentimentAnalysis/blob/m
 ### <(expected) Knowledgebase>
 [KG example](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwso2.com%2Ffiles%2FFeatureImage.png&imgrefurl=https%3A%2F%2Fwso2.com%2Fblog%2Fresearch%2Fprobabilistic-error-detection-model-for-knowledge-graph-refinement&docid=f00lR5y_zMQLcM&tbnid=r3ahy0CiSNgHxM%3A&vet=10ahUKEwjg7cuAwITkAhVQUd4KHY8uD1sQMwh-KAIwAg..i&w=974&h=583&safe=active&bih=810&biw=1571&q=knowledge%20graph&ved=0ahUKEwjg7cuAwITkAhVQUd4KHY8uD1sQMwh-KAIwAg&iact=mrc&uact=8)
 
+### 학술적 중요도
+
+https://www.journals.elsevier.com/future-generation-computer-systems/call-for-papers/special-issue-on-machine-learning-and-knowledge-graphs
+
 ****
 **Refrences: 
 
