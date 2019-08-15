@@ -13,25 +13,20 @@ Welcome to the SentimentAnalysis wiki!
 
 https://github.com/HanInformatics/SentimentAnalysis/tree/master/data
 
-example) https://github.com/HanInformatics/SentimentAnalysis/blob/master/data/공황장애
-
-headword:공황장애
-
-summary:공황 장애란 심한 불안 발작과 이에 동반되는 다양한 신체 증상들이 아무런 예고 없이 갑작스럽게 발생하는 불안장애의 하나입니다.
-
-개요:
-원인:
-증상:
-치료:
+Terminology example) https://github.com/HanInformatics/SentimentAnalysis/blob/master/data/공황장애
 
 ![용어](https://github.com/HanInformatics/SentimentAnalysis/blob/master/psy_terminology_view.png)
+
+News article example) https://github.com/HanInformatics/SentimentAnalysis/blob/master/data/psydb.db
+
 ![기사](https://github.com/HanInformatics/SentimentAnalysis/blob/master/psy_news_view.png)
 
 ## 3. 향후 할 일: 2019년 12월 
-###  Knowledge Graph: Text DB -> Graph DB?, Structured DB!
-From Terminology & Text data to the Knowledgebase of linking associated words/phrases
-  ##### - 정서 장애 용어의 개념을 표현하는 지식 그래프(Knowledge graph) 구축 및 개발. 
-      * What is KG? -> [What is KG?](https://www.google.com/search?q=knowledge+graph&oq=Knowledge+graph&aqs=chrome.0.0j69i65j0l4.3926j0j9&sourceid=chrome&ie=UTF-8)
+### 지식그래프(Knowledge Graph): Text DB -> Graph DB?, Structured DB!
+ * What is KG? -> [What is KG?](https://www.google.com/search?q=knowledge+graph&oq=Knowledge+graph&aqs=chrome.0.0j69i65j0l4.3926j0j9&sourceid=chrome&ie=UTF-8)
+
+  ##### - 정서 장애 용어의 개념을 표현하는 지식 그래프 구축 및 개발. 
+     
   ##### - 일반 감성(느낌, 생각, 의견), 감정 어휘를 표현하는 지식 그래프 구축 및 개발. 
 
 ### <(expected) Knowledgebase>
