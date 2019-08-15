@@ -37,7 +37,7 @@ News article example) https://github.com/HanInformatics/SentimentAnalysis/blob/m
 https://www.journals.elsevier.com/future-generation-computer-systems/call-for-papers/special-issue-on-machine-learning-and-knowledge-graphs
 
 ****
-**Refrences: 
+**References: 
 
 https://en.wikipedia.org/wiki/Knowledge_Graph
 
